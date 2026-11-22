@@ -11,10 +11,7 @@
 | Item | Details |
 |---|---|
 | Program | Data Science & AI Complete Curriculum |
-| Stage | 4 — Deep Learning & Neural Networks |
-| Suggested duration | 20 hours |
-| Level | Intermediate |
-| Target audience | Graduates in Computer Science, IT, or related fields |
+| Stage | 3 — Deep Learning & Neural Networks |
 | Main outcome | Understand and implement core deep learning architectures |
 | Main tools | TensorFlow, Keras, PyTorch, OpenCV |
 
