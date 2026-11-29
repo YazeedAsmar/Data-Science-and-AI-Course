@@ -5,8 +5,7 @@
 **Program:** Data Science & AI  
 **Stage:** Machine Learning  
 **Business Case:** AdventureWorks — Customer Purchase Prediction  
-**Level:** Intermediate  
-**Language:** English (B2)
+
 
 ---
 
