@@ -42,7 +42,7 @@ The learning journey progresses from fundamental concepts and data preparation t
 
 ### Part 6 — Unsupervised Learning and Clustering
 
-16. [Unsupervised Learning and Clustering](ML_16_Unsupervised_Learning_Clustering.ipynb)
+16. [Unsupervised Learning and Clustering](ML_16_Unsupervised_Learning_Clustering.md)
 
 ---
 [Project](https://colab.research.google.com/drive/1OiYCnHFKmBfZpLDdXOLji1VRjYANZT0G?usp=sharing)
