@@ -5,9 +5,6 @@
 **Program:** Data Science & AI  
 **Stage:** Machine Learning  
 **Business Case:** AdventureWorks — Customer Segmentation  
-**Level:** Beginner to Intermediate  
-**Estimated Teaching Time:** 5–6 hours  
-**Environment:** Python 3 · Google Colab / Jupyter
 
 ---
 
