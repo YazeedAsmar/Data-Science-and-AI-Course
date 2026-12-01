@@ -15,7 +15,7 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 ### Part 1 — Database Fundamentals & Data Warehousing
 
 1. [Database Fundamentals and SQL for Data Engineering](./DE_01_Database_Fundamentals_and_SQL_for_Data_Engineering.ipynb)
-2. [Data Warehousing and Dimensional Modeling](./DE_02_Data_Warehousing_and_Dimensional_Modeling.ipynb)
+2. [Data Warehousing and Dimensional Modeling](./DE_02_Data_Warehousing_and_Dimensional_Modeling.md)
 
 ### Part 2 — Data Ingestion & Pipeline Development
 
