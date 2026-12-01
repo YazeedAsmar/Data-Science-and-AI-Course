@@ -6,8 +6,6 @@
 **Stage:** Stage 3 — Data Engineering & Big Data  
 **Unit:** DE 02  
 **Environment:** Microsoft SQL Server 2025 · AdventureWorksDW2022 · VS Code MSSQL Extension  
-**Level:** Intermediate  
-**Language:** English
 
 ---
 
