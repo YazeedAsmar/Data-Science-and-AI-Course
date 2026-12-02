@@ -20,14 +20,11 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 
 #### Python & SQL Integration
 
-A practical extension of the first two units, connecting database concepts, SQL querying, and Python-based data extraction through an applied business project.
-
 - **Python Database Connectivity — SQL Server**
   - [Jupyter Notebook](./Python_Database_Connectivity_SQL_Server.ipynb)
   - [Open in Google Colab](https://colab.research.google.com/drive/1k8Bf4PDrEJXXkIUtVeV6bQQ_m2NwLOVu?usp=sharing)
 
 - **Applied Project — Late Shipment Prediction**
-  - [Instructor Solution Notebook](./Late_Shipment_Prediction_AdventureWorksDW2022_Instructor_Solution.ipynb)
   - [Open in Google Colab](https://colab.research.google.com/drive/1NnibgWSp2CA_6ZF3pdc6Vv1F6L-rp-1Q?usp=sharing)
 
 ### Part 2 — Data Ingestion & Pipeline Development
