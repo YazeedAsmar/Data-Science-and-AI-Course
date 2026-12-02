@@ -10,12 +10,40 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 
 ---
 
+
 ## Table of Contents
 
 ### Part 1 — Database Fundamentals & Data Warehousing
 
 1. [Database Fundamentals and SQL for Data Engineering](./DE_01_Database_Fundamentals_and_SQL_for_Data_Engineering.md)
 2. [Data Warehousing and Dimensional Modeling](./DE_02_Data_Warehousing_and_Dimensional_Modeling.md)
+
+#### Python & SQL Integration
+
+A practical extension of the first two units, connecting database concepts, SQL querying, and Python-based data extraction through an applied business project.
+
+- **Python Database Connectivity — SQL Server**
+  - [Jupyter Notebook](./Python_Database_Connectivity_SQL_Server.ipynb)
+  - [Open in Google Colab](https://colab.research.google.com/drive/1k8Bf4PDrEJXXkIUtVeV6bQQ_m2NwLOVu?usp=sharing)
+
+- **Applied Project — Late Shipment Prediction**
+  - [Instructor Solution Notebook](./Late_Shipment_Prediction_AdventureWorksDW2022_Instructor_Solution.ipynb)
+  - [Open in Google Colab](https://colab.research.google.com/drive/1NnibgWSp2CA_6ZF3pdc6Vv1F6L-rp-1Q?usp=sharing)
+
+### Part 2 — Data Ingestion & Pipeline Development
+
+3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.ipynb)
+4. [ETL, ELT and Incremental Data Pipelines](./DE_04_ETL_ELT_and_Incremental_Data_Pipelines.ipynb)
+
+### Part 3 — Big Data & Distributed Processing
+
+5. [Apache Spark and Big Data Fundamentals](./DE_05_Apache_Spark_and_Big_Data_Fundamentals.ipynb)
+
+### Part 4 — Workflow Orchestration & Modern Data Platforms
+
+6. [Apache Airflow Workflow Orchestration](./DE_06_Apache_Airflow_Workflow_Orchestration.ipynb)
+7. [Data Lakehouse and Delta Lake](./DE_07_Data_Lakehouse_and_Delta_Lake.ipynb)
+
 
 ### Part 2 — Data Ingestion & Pipeline Development
 
