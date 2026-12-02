@@ -21,11 +21,10 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 #### Python & SQL Integration
 
 - **Python Database Connectivity — SQL Server**
-  - [Jupyter Notebook](./Python_Database_Connectivity_SQL_Server.ipynb)
   - [Open in Google Colab](https://colab.research.google.com/drive/1k8Bf4PDrEJXXkIUtVeV6bQQ_m2NwLOVu?usp=sharing)
 
 - **Applied Project — Late Shipment Prediction**
-  - [Open in Google Colab](https://colab.research.google.com/drive/1NnibgWSp2CA_6ZF3pdc6Vv1F6L-rp-1Q?usp=sharing)
+  - [Open in Google Colab](https://colab.research.google.com/drive/1sVRnzsjSP_pMAhfThFu86IZBOtITqAC6?usp=sharing)
 
 ### Part 2 — Data Ingestion & Pipeline Development
 
