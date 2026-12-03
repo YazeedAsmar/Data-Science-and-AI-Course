@@ -18,13 +18,6 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 1. [Database Fundamentals and SQL for Data Engineering](./DE_01_Database_Fundamentals_and_SQL_for_Data_Engineering.md)
 2. [Data Warehousing and Dimensional Modeling](./DE_02_Data_Warehousing_and_Dimensional_Modeling.md)
 
-#### Python & SQL Integration
-
-- **Python Database Connectivity — SQL Server**
-  - [Open in Google Colab](https://colab.research.google.com/drive/1k8Bf4PDrEJXXkIUtVeV6bQQ_m2NwLOVu?usp=sharing)
-
-- **Applied Project — Late Shipment Prediction**
-  - [Open in Google Colab](https://colab.research.google.com/drive/1sVRnzsjSP_pMAhfThFu86IZBOtITqAC6?usp=sharing)
 
 ### Part 2 — Data Ingestion & Pipeline Development
 
