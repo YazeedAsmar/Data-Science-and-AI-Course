@@ -18,18 +18,19 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 1. [Database Fundamentals and SQL for Data Engineering](./DE_01_Database_Fundamentals_and_SQL_for_Data_Engineering.md)
 2. [Data Warehousing and Dimensional Modeling](./DE_02_Data_Warehousing_and_Dimensional_Modeling.md)
 
-
-### Part 2 — Data Ingestion & Pipeline Development
-
-3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.ipynb)
-4. [ETL, ELT and Incremental Data Pipelines](./DE_04_ETL_ELT_and_Incremental_Data_Pipelines.ipynb)
-
 #### Python & SQL Integration
 
 - *Python Database Connectivity — SQL Server*
   - [Open in Google Colab](https://colab.research.google.com/drive/1vyZopMVOzjE9L-7bzM1U8lW2Swx2oeUx?usp=sharing)
   - *Applied Project — Late Shipment Prediction*
   - [Open in Google Colab](https://colab.research.google.com/drive/1fkWLwDwVFGY0YWMGKgmwoFCsc-T9tyR5?usp=sharing)
+
+### Part 2 — Data Ingestion & Pipeline Development
+
+3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.ipynb)
+4. [ETL, ELT and Incremental Data Pipelines](./DE_04_ETL_ELT_and_Incremental_Data_Pipelines.ipynb)
+
+
 
 ### Part 3 — Big Data & Distributed Processing
 
