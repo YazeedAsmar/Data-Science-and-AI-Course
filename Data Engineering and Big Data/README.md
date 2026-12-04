@@ -41,10 +41,6 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 6. [Apache Airflow Workflow Orchestration](./DE_06_Apache_Airflow_Workflow_Orchestration.ipynb)
 7. [Data Lakehouse and Delta Lake](./DE_07_Data_Lakehouse_and_Delta_Lake.ipynb)
 
-### Part 4 — Workflow Orchestration & Modern Data Platforms
-
-6. [Apache Airflow Workflow Orchestration](./DE_06_Apache_Airflow_Workflow_Orchestration.ipynb)
-7. [Data Lakehouse and Delta Lake](./DE_07_Data_Lakehouse_and_Delta_Lake.ipynb)
 
 ---
 
