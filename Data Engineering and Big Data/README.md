@@ -41,16 +41,6 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 6. [Apache Airflow Workflow Orchestration](./DE_06_Apache_Airflow_Workflow_Orchestration.ipynb)
 7. [Data Lakehouse and Delta Lake](./DE_07_Data_Lakehouse_and_Delta_Lake.ipynb)
 
-
-### Part 2 — Data Ingestion & Pipeline Development
-
-3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.ipynb)
-4. [ETL, ELT and Incremental Data Pipelines](./DE_04_ETL_ELT_and_Incremental_Data_Pipelines.ipynb)
-
-### Part 3 — Big Data & Distributed Processing
-
-5. [Apache Spark and Big Data Fundamentals](./DE_05_Apache_Spark_and_Big_Data_Fundamentals.ipynb)
-
 ### Part 4 — Workflow Orchestration & Modern Data Platforms
 
 6. [Apache Airflow Workflow Orchestration](./DE_06_Apache_Airflow_Workflow_Orchestration.ipynb)
