@@ -27,7 +27,7 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 
 ### Part 2 — Data Ingestion & Pipeline Development
 
-3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.ipynb)
+3. [Python Data Ingestion and API Integration](./DE_03_Python_Data_Ingestion_and_API_Integration.md)
 4. [ETL, ELT and Incremental Data Pipelines](./DE_04_ETL_ELT_and_Incremental_Data_Pipelines.ipynb)
 
 
