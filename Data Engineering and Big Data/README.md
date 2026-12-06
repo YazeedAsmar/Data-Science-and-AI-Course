@@ -22,7 +22,7 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 
 - *Python Database Connectivity — SQL Server*
   - [Open in Google Colab](https://colab.research.google.com/drive/1vyZopMVOzjE9L-7bzM1U8lW2Swx2oeUx?usp=sharing)
-  - *Applied Project — Late Shipment Prediction*
+- *Applied Project — Late Shipment Prediction*
   - [Open in Google Colab](https://colab.research.google.com/drive/1fkWLwDwVFGY0YWMGKgmwoFCsc-T9tyR5?usp=sharing)
 
 ### Part 2 — Data Ingestion & Pipeline Development
