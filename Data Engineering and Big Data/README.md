@@ -34,7 +34,7 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 
 ### Part 3 — Big Data & Distributed Processing
 
-5. [Apache Spark and Big Data Fundamentals](./DE_05_Apache_Spark_and_Big_Data_Fundamentals.ipynb)
+5. [Apache Spark and Big Data Fundamentals](./DE_05_Apache_Spark_and_Big_Data_Fundamentals.md)
 
 ### Part 4 — Workflow Orchestration & Modern Data Platforms
 
