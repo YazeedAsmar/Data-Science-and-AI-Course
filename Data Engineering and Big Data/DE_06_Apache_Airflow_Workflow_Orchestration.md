@@ -1,7 +1,6 @@
 # DE 06 — Apache Airflow & Workflow Orchestration
 
-![Open in Google Colab](https://colab.research.google.com/drive/1SPCxQOSwUPq4g0qlNcmE3fz1SFDtoRNh?usp=sharing)
-
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1SPCxQOSwUPq4g0qlNcmE3fz1SFDtoRNh?usp=sharing)
 
 **Stage 3: Data Engineering & Big Data | Data Science & AI Program**
 
@@ -9,13 +8,13 @@
 
 ## Overview
 
-This unit introduces **Apache Airflow** as a workflow orchestration platform for coordinating data pipelines. It explains how workflows are represented as Python-based Directed Acyclic Graphs (DAGs), how tasks depend on one another, and how Airflow manages scheduling, execution, retries, and operational visibility.
+This unit introduces **Apache Airflow** as a workflow orchestration platform for coordinating data engineering pipelines. It explains how workflows are represented as Python-based Directed Acyclic Graphs (DAGs), how tasks depend on one another, and how Airflow supports scheduling, retries, monitoring, and operational recovery.
 
-Using the AdventureWorks sales-processing scenario, the unit connects the data engineering skills developed in the previous modules and explains how Airflow coordinates work performed by Python, SQL, Spark, and other processing systems.
+The unit uses the AdventureWorks business context to connect orchestration with the skills developed in previous modules: SQL, dimensional modeling, Python-based ingestion, ETL/ELT pipelines, and Apache Spark.
 
-**Business objective:** Design and operate a maintainable workflow that coordinates pipeline tasks and makes execution observable and recoverable.
+The practical focus is on understanding DAG structure, designing task dependencies, authoring workflows with the Airflow 3 TaskFlow API, interpreting schedules and data intervals, and planning for reliable operation.
 
-> **Notebook access:** Add the Google Colab URL for this notebook to the repository README badge or link when publishing it. A Colab URL was not included with this upload.
+**Business objective:** Design, validate, and operate a maintainable workflow that coordinates data pipeline tasks and makes execution observable and recoverable.
 
 ## Learning Outcomes
 
@@ -35,7 +34,7 @@ By the end of this unit, you should be able to:
 - Explain the roles of Params, Variables, Connections, Operators, and Sensors.
 - Monitor DAG runs, inspect task logs, and investigate failures.
 - Test DAG parsing and task logic before deployment.
-- Explain how Airflow can orchestrate an AdventureWorks data workflow.
+- Orchestrate a practical AdventureWorks data workflow.
 
 ## Table of Contents
 
@@ -48,7 +47,7 @@ By the end of this unit, you should be able to:
 7. [Retries, Timeouts, and Failure Handling](#7-retries-timeouts-and-failure-handling)
 8. [Monitoring, Logs, and Operational Practices](#8-monitoring-logs-and-operational-practices)
 9. [Testing and Deployment Environments](#9-testing-and-deployment-environments)
-10. [Practical Task-Design Exercise](#10-practical-task-design-exercise)
+10. [Practical Exercise: Define Task Inputs and Outputs](#10-practical-exercise-define-task-inputs-and-outputs)
 
 ---
 
@@ -102,7 +101,7 @@ Airflow coordinates when these activities run and how they depend on one another
 
 ## 2. Introduction to Apache Airflow
 
-Apache Airflow is an open-source platform for developing, scheduling, and monitoring workflows. Workflows are defined as Python code, making them suitable for version control, code review, collaboration, and testing.
+Apache Airflow is an open-source platform for developing, scheduling, and monitoring workflows. Workflows are defined as Python code, making them versionable, testable, and maintainable.
 
 Common use cases include:
 
@@ -127,6 +126,10 @@ Common use cases include:
 - A streaming engine designed to process every event continuously.
 
 Use Airflow when work consists of identifiable tasks and dependencies that need scheduling, retries, and operational monitoring.
+
+### Workflows as Code
+
+DAGs are written in Python. This supports version control with Git, code review, collaboration, reusable patterns, automated testing, and controlled deployment.
 
 ## 3. Airflow Architecture
 
@@ -306,6 +309,19 @@ A good task has:
 
 Avoid one enormous task for an entire workflow. Also avoid excessive tiny tasks that add unnecessary orchestration overhead.
 
+### Practical Exercise — Define Task Inputs and Outputs
+
+The notebook creates a small Pandas DataFrame to describe the inputs and outputs of a four-step workflow:
+
+| Task | Input | Output |
+|---|---|---|
+| `extract_orders` | Operational source | Source file reference |
+| `validate_orders` | Source reference | Validated file reference |
+| `transform_orders` | Validated reference | Curated dataset reference |
+| `publish_metrics` | Curated reference | Published status |
+
+This exercise reinforces a key orchestration principle: tasks should exchange clear, lightweight references and metadata rather than moving large datasets through the orchestration layer.
+
 ## 6. Scheduling and Data Intervals
 
 ### Scheduling a DAG
@@ -373,9 +389,7 @@ default_args = {
 
 Retries help with transient failures; they do not fix invalid business logic or malformed source data.
 
-### Operational Reliability
-
-The notebook introduces important reliability concepts such as idempotency, reruns, and backfills in its learning outcomes and operational discussion. These are essential considerations when designing production workflows: a rerun should not unintentionally duplicate or corrupt previously written data.
+The notebook also shows the beginning of a DAG configuration that applies `default_args`. Treat that cell as an incomplete illustrative fragment: it ends before a complete DAG function definition and should not be copied and executed as a standalone DAG.
 
 ## 8. Monitoring, Logs, and Operational Practices
 
@@ -442,17 +456,17 @@ A notebook can help develop Python logic, but an Airflow deployment must provide
 4. Keep credentials and cloud access controlled.
 5. Explain trial limits and billing before students activate cloud resources.
 
-The notebook mentions Astronomer Astro as a managed Airflow option. Trial availability, duration, and credit limits can change; review the provider's current terms before using it in class.
+The notebook mentions Astronomer Astro as a managed Airflow option. It requires account registration and has time and credit limits; it is not an unlimited free classroom service.
 
 ### Local Development Alternative
 
-The notebook presents the official Airflow standalone quick start:
+The official Airflow quick start supports local development using a compatible Python environment and:
 
 ```bash
 airflow standalone
 ```
 
-This starts local services for development and testing. It is not a production deployment. Local installation is optional rather than a prerequisite for this course.
+This starts local services for development and testing. It is not a production deployment. For this course, local installation is optional rather than a prerequisite.
 
 ### DAG Testing
 
@@ -465,26 +479,11 @@ A useful testing sequence includes:
 5. A complete DAG run with controlled data.
 6. Verification of output counts and business totals.
 
-## 10. Practical Task-Design Exercise
-
-The notebook includes a short exercise that asks learners to identify task inputs and outputs in a simple data workflow.
-
-The provided task-design table contains:
-
-| Task | Input | Output |
-|---|---|---|
-| `extract_orders` | Operational source | Source file reference |
-| `validate_orders` | Source reference | Validated file reference |
-| `transform_orders` | Validated reference | Curated dataset reference |
-| `publish_metrics` | Curated reference | Published status |
-
-This exercise reinforces an important orchestration design principle: tasks should exchange clear, lightweight references and metadata rather than moving large datasets through the orchestration layer.
-
 ---
 
 ## Environment and Tools
 
-| Tool | Purpose in this unit |
+| Tool | Purpose |
 |---|---|
 | Python | Author DAG source code and task logic |
 | Google Colab / Jupyter | Study concepts and validate ordinary Python logic |
@@ -501,17 +500,18 @@ The notebook contains conceptual explanations, DAG examples embedded in Markdown
 
 ## Scope and Coverage Notes
 
-The notebook's learning outcomes and table of contents mention several concepts that are not developed as dedicated practical sections in the current notebook. These include:
+The learning outcomes and table of contents mention several concepts that are not developed as dedicated sections or practical exercises in the current notebook:
 
-- XCom, Params, Variables, and Connections.
-- Operators and Sensors.
-- Catchup configuration and backfills as hands-on examples.
-- A complete AdventureWorks orchestration workshop.
-- A standalone practical challenge.
+- **XCom:** mentioned in the learning outcomes and operational best practices, but no dedicated explanation or code example is provided.
+- **Params and Variables:** listed in the learning outcomes and table of contents, but not explained or demonstrated.
+- **Connections:** mentioned in the learning outcomes and operational practices, but no connection setup or usage example is included.
+- **Operators and Sensors:** listed in the learning outcomes and table of contents, but no dedicated sections or code examples are present.
+- **Catchup, idempotency, reruns, and backfills:** mentioned in the learning outcomes, but not developed as practical examples.
+- **AdventureWorks Orchestration Workshop and Practical Challenge:** listed in the table of contents, but these sections are not present in the notebook body.
 
-The notebook also introduces retries and execution timeouts, but its retry configuration is shown as a code example in Markdown rather than as a DAG that is deployed and executed. The final operational sections explain monitoring, logs, testing, and deployment concepts, but there is no live Airflow execution evidence in the notebook.
+The notebook does contain a small task input/output design exercise, but it does not build or execute a complete AdventureWorks Airflow pipeline.
 
-These distinctions are intentional in this README so that learners can see what the current notebook explains and what would require an additional lab.
+The table of contents lists sections 8 and 9 for XCom/configuration concepts and Operators/Sensors, while the body moves from section 7 to section 10. The README reflects the actual notebook content rather than presenting those listed topics as completed lessons.
 
 ## Recommended Study Approach
 
@@ -552,7 +552,6 @@ These distinctions are intentional in this README so that learners can see what 
 - A schedule defines when DAG runs are created; logical dates and data intervals define the time period associated with a run.
 - Retries are useful for transient failures, but they do not correct invalid data or faulty logic.
 - Idempotency is important when tasks may be retried or rerun.
-- XCom is intended for small metadata exchange, not large dataset transfer.
 - Airflow's UI and logs support monitoring and troubleshooting.
 - Colab can be used to author and study DAG code, but a separate Airflow environment is required to schedule and execute DAGs.
 - Airflow coordinates tools such as Python, SQL, and Spark; it does not replace them.
