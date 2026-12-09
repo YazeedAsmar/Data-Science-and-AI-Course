@@ -1,5 +1,8 @@
 # DE 06 — Apache Airflow & Workflow Orchestration
 
+[![Open in Google Colab](https://colab.research.google.com/drive/1SPCxQOSwUPq4g0qlNcmE3fz1SFDtoRNh?usp=sharing)
+
+
 **Stage 3: Data Engineering & Big Data | Data Science & AI Program**
 
 ---
