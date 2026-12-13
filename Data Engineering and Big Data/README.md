@@ -42,6 +42,10 @@ The notebooks follow a progressive, hands-on learning approach, using the **Adve
 7. [Data Lakehouse and Delta Lake](./DE_07_Data_Lakehouse_and_Delta_Lake.md)
 
 
+### Part 5 — RAG Applications with Python
+
+- [RAG Applications with Python](https://colab.research.google.com/drive/1p0O14lEvY-D9kT4Pu0wv0Yw1FDggZ5wj?usp=sharing)
+
 ---
 
 ## Learning Path
