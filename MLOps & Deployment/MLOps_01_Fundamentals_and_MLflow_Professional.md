@@ -6,7 +6,8 @@ The notebook uses a traditional machine learning workflow to establish the found
 
 ## Open in Google Colab
 
-[![Open In Colab](https://colab.research.google.com/drive/1f1VC8Kzy4e-tQAJ70jVecuG0LWsHzFOr?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1f1VC8Kzy4e-tQAJ70jVecuG0LWsHzFOr?usp=sharing)
+
 
 You can also download the `.ipynb` file and run it in Jupyter Notebook, JupyterLab, or Visual Studio Code with the Jupyter extension.
 
