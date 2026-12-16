@@ -4,6 +4,12 @@
 
 ---
 
+## Open in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/drive/1OfdMY8AN8VNt2Dm6OZcrnc6ZfK9NGPYJ?usp=sharing)
+
+---
+
 ## Overview
 
 This unit takes the local model-serving application developed in the previous unit and prepares it for a more controlled runtime environment. You will package a FastAPI application into a Docker image, run it as a container, configure its connection to Ollama, and manage the services with Docker Compose.
