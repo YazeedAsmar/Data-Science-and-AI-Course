@@ -6,7 +6,7 @@
 
 ## Open in Google Colab
 
-[![Open In Colab](https://colab.research.google.com/drive/1OfdMY8AN8VNt2Dm6OZcrnc6ZfK9NGPYJ?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1OfdMY8AN8VNt2Dm6OZcrnc6ZfK9NGPYJ?usp=sharing)
 
 ---
 
